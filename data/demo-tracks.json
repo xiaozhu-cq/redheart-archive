@@ -1,0 +1,2031 @@
+{
+  "generatedAt": "2026-12-18T06:18:26.106Z",
+  "source": "网易云音乐公开歌曲信息与音乐百科标签（演示数据，不含音频）",
+  "count": 90,
+  "tracks": [
+    {
+      "id": "186016",
+      "name": "晴天",
+      "artist": "周杰伦",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "叶惠美",
+      "albumId": "18905",
+      "cover": "https://p3.music.126.net/ZGffiDQZrGj5s_hnR1CNbg==/109951165566379710.jpg",
+      "duration": 269000,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "治愈",
+        "KTV",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "66842",
+      "name": "十年",
+      "artist": "陈奕迅",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": "黑白灰",
+      "albumId": "6548",
+      "cover": "https://p3.music.126.net/wECqsELfPFdVNLpW0QWhmA==/109951171836564936.jpg",
+      "duration": 205423,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "苦情",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "233931",
+      "name": "泡沫",
+      "artist": "G.E.M.邓紫棋",
+      "artists": [
+        "G.E.M.邓紫棋"
+      ],
+      "album": "Xposed",
+      "albumId": "23497",
+      "cover": "https://p3.music.126.net/3XEICRFzQPrHPUMD0xm1Jw==/109951163069323980.jpg",
+      "duration": 258866,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "抑郁",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "516823132",
+      "name": "大鱼 (唱片版)",
+      "artist": "周深",
+      "artists": [
+        "周深"
+      ],
+      "album": "深的深",
+      "albumId": "36726020",
+      "cover": "https://p4.music.126.net/Ay5wDVF_0TXZmE2K_ljX4g==/109951171292487969.jpg",
+      "duration": 317597,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "KTV",
+        "平静",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "569200213",
+      "name": "消愁",
+      "artist": "毛不易",
+      "artists": [
+        "毛不易"
+      ],
+      "album": "平凡的一天",
+      "albumId": "39483040",
+      "cover": "https://p4.music.126.net/vmCcDvD1H04e9gm97xsCqg==/109951163350929740.jpg",
+      "duration": 261346,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "抑郁",
+        "苦情",
+        "治愈",
+        "孤独",
+        "酒吧",
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1293886117",
+      "name": "年少有为",
+      "artist": "李荣浩",
+      "artists": [
+        "李荣浩"
+      ],
+      "album": "耳朵",
+      "albumId": "73914415",
+      "cover": "https://p3.music.126.net/tt8xwK-ASC2iqXNUXYKoDQ==/109951163606377163.jpg",
+      "duration": 279196,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "抑郁",
+        "苦情",
+        "KTV",
+        "酒吧",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "108914",
+      "name": "江南",
+      "artist": "林俊杰",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": "第二天堂",
+      "albumId": "10804",
+      "cover": "https://p3.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
+      "duration": 267946,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "苦情",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "454828887",
+      "name": "遇见",
+      "artist": "孙燕姿",
+      "artists": [
+        "孙燕姿"
+      ],
+      "album": "白羽毛之恋 华语典藏情歌 Vol.2",
+      "albumId": "35140205",
+      "cover": "https://p4.music.126.net/KZ0VfIoFYsxpjz9sTQuLVQ==/17687843556430013.jpg",
+      "duration": 209760,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "思念",
+        "治愈",
+        "平静",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "513360721",
+      "name": "云烟成雨",
+      "artist": "房东的猫",
+      "artists": [
+        "房东的猫"
+      ],
+      "album": "云烟成雨",
+      "albumId": "36583135",
+      "cover": "https://p4.music.126.net/DSTg1dR7yKsyGq4IK3NL8A==/109951163046050093.jpg",
+      "duration": 240782,
+      "genres": [
+        "原声带-动画片原声",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "治愈",
+        "酒吧",
+        "悲伤",
+        "家务",
+        "通勤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "26598946",
+      "name": "山丘",
+      "artist": "李宗盛",
+      "artists": [
+        "李宗盛"
+      ],
+      "album": "山丘",
+      "albumId": "2532111",
+      "cover": "https://p4.music.126.net/0tEzUaiiWOb3gOgQaYKATg==/109951163023734669.jpg",
+      "duration": 405800,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "KTV",
+        "平静",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1847408145",
+      "name": "月亮代表我的心",
+      "artist": "邓丽君",
+      "artists": [
+        "邓丽君"
+      ],
+      "album": "90年代粵語情歌集",
+      "albumId": "127855315",
+      "cover": "https://p3.music.126.net/LzkzNYJ7zzb9b3ofOac2Qg==/109951168146310081.jpg",
+      "duration": 208813,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "浪漫",
+        "KTV",
+        "婚礼",
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "537854958",
+      "name": "小幸运",
+      "artist": "田馥甄",
+      "artists": [
+        "田馥甄"
+      ],
+      "album": "我的少女时代 电影原声带",
+      "albumId": "37542525",
+      "cover": "https://p3.music.126.net/map_bskLgpoJ89l-5jskDw==/109951168619955782.jpg",
+      "duration": 265521,
+      "genres": [
+        "原声带-电影原声",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "418603077",
+      "name": "告白气球",
+      "artist": "周杰伦",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "周杰伦的床边故事",
+      "albumId": "34720827",
+      "cover": "https://p3.music.126.net/cUTk0ewrQtYGP2YpPZoUng==/3265549553028224.jpg",
+      "duration": 215146,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "甜蜜",
+        "KTV",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1952285469",
+      "name": "小情歌 (苏打绿版)",
+      "artist": "苏打绿",
+      "artists": [
+        "苏打绿"
+      ],
+      "album": "小宇宙 (苏打绿版)",
+      "albumId": "145801010",
+      "cover": "https://p4.music.126.net/jCqK50L1bmtUXJ6c-6L5Og==/109951169158810091.jpg",
+      "duration": 276626,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "浪漫",
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "97357",
+      "name": "那些年",
+      "artist": "胡夏",
+      "artists": [
+        "胡夏"
+      ],
+      "album": "那些年，我们一起追的女孩 电影原声带",
+      "albumId": "9502",
+      "cover": "https://p4.music.126.net/GyH5RG2HUo78PJ161NCY8A==/109951165966760453.jpg",
+      "duration": 371080,
+      "genres": [
+        "原声带-电影原声",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "思念",
+        "苦情",
+        "治愈",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "254574",
+      "name": "后来",
+      "artist": "刘若英",
+      "artists": [
+        "刘若英"
+      ],
+      "album": "我等你",
+      "albumId": "25437",
+      "cover": "https://p4.music.126.net/eBF7bHnJYBUfOFrJ_7SUfw==/109951163351825356.jpg",
+      "duration": 341400,
+      "genres": [
+        "流行-华语流行"
+      ],
+      "tags": [
+        "思念",
+        "苦情",
+        "孤独",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1901371647",
+      "name": "孤勇者",
+      "artist": "陈奕迅",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": "孤勇者",
+      "albumId": "137142551",
+      "cover": "https://p3.music.126.net/HXfXIIBCk5w96MiY1Wdsqw==/109951171836610847.jpg",
+      "duration": 256000,
+      "genres": [
+        "原声带-动画片原声",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "热血励志",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "185811",
+      "name": "青花瓷",
+      "artist": "周杰伦",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "我很忙",
+      "albumId": "18886",
+      "cover": "https://p4.music.126.net/STWQpRLgUBOcXQIDPoEL_A==/109951163533011733.jpg",
+      "duration": 239000,
+      "genres": [
+        "国风-国风流行",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "浪漫",
+        "治愈",
+        "学习",
+        "KTV"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "185709",
+      "name": "稻香",
+      "artist": "周杰伦",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "魔杰座",
+      "albumId": "18877",
+      "cover": "https://p3.music.126.net/HBanuZpt8SD2kf15AFa6Og==/109951163200234839.jpg",
+      "duration": 223453,
+      "genres": [
+        "流行-华语流行",
+        "嘻哈说唱-流行说唱"
+      ],
+      "tags": [
+        "学习",
+        "KTV",
+        "欢快",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "185701",
+      "name": "兰亭序",
+      "artist": "周杰伦",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "魔杰座",
+      "albumId": "18877",
+      "cover": "https://p3.music.126.net/HBanuZpt8SD2kf15AFa6Og==/109951163200234839.jpg",
+      "duration": 253000,
+      "genres": [
+        "国风-国风流行",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "KTV",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1454730043",
+      "name": "赤伶",
+      "artist": "李玉刚",
+      "artists": [
+        "李玉刚"
+      ],
+      "album": "赤伶",
+      "albumId": "90729980",
+      "cover": "https://p3.music.126.net/0el5yaTEo3KjeJjL3ZXxmg==/109951165054951989.jpg",
+      "duration": 300000,
+      "genres": [
+        "国风-国风流行",
+        "国风-国风戏腔"
+      ],
+      "tags": [
+        "思念",
+        "KTV",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1472862669",
+      "name": "沧海一声笑",
+      "artist": "GAI周延 / 刘煜",
+      "artists": [
+        "GAI周延",
+        "刘煜"
+      ],
+      "album": "沧海一声笑",
+      "albumId": "94296929",
+      "cover": "https://p4.music.126.net/0JspHT1OOu7O6ypxRiA3tQ==/109951165289413899.jpg",
+      "duration": 316279,
+      "genres": [
+        "原声带-综艺原声",
+        "国风-国风嘻哈",
+        "国风-国风戏腔"
+      ],
+      "tags": [
+        "思念",
+        "热血励志",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1895377452",
+      "name": "同桌的你",
+      "artist": "老狼",
+      "artists": [
+        "老狼"
+      ],
+      "album": "龙凤金歌榜",
+      "albumId": "136190130",
+      "cover": "https://p3.music.126.net/BlUFI90gZ2bAfzyb3ZCBQA==/109951166626440183.jpg",
+      "duration": 230359,
+      "genres": [
+        "民谣-校园民谣"
+      ],
+      "tags": [
+        "治愈",
+        "KTV",
+        "校园",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "109530",
+      "name": "童年",
+      "artist": "罗大佑",
+      "artists": [
+        "罗大佑"
+      ],
+      "album": "之乎者也",
+      "albumId": "10855",
+      "cover": "https://p3.music.126.net/GR6OSPO_tYmk_U9g0OhR_A==/109951172346449536.jpg",
+      "duration": 234973,
+      "genres": [
+        "民谣"
+      ],
+      "tags": [
+        "治愈",
+        "KTV",
+        "校园",
+        "放松",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "436514312",
+      "name": "成都",
+      "artist": "赵雷",
+      "artists": [
+        "赵雷"
+      ],
+      "album": "成都",
+      "albumId": "34930257",
+      "cover": "https://p3.music.126.net/57o5J3oaf1srPog40IU1Aw==/109951174184968965.jpg",
+      "duration": 328020,
+      "genres": [
+        "民谣"
+      ],
+      "tags": [
+        "酒吧",
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "28815250",
+      "name": "平凡之路",
+      "artist": "朴树",
+      "artists": [
+        "朴树"
+      ],
+      "album": "猎户星座",
+      "albumId": "35444067",
+      "cover": "https://p4.music.126.net/W_5XiCv3rGS1-J7EXpHSCQ==/18885211718782327.jpg",
+      "duration": 302119,
+      "genres": [
+        "原声带-电影原声",
+        "民谣"
+      ],
+      "tags": [
+        "学习",
+        "KTV",
+        "放松",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "30431366",
+      "name": "奇妙能力歌",
+      "artist": "陈粒",
+      "artists": [
+        "陈粒"
+      ],
+      "album": "如也",
+      "albumId": "3098832",
+      "cover": "https://p4.music.126.net/VuJFMbXzpAProbJPoXLv7g==/7721870161993398.jpg",
+      "duration": 253090,
+      "genres": [
+        "民谣-独立民谣"
+      ],
+      "tags": [
+        "治愈",
+        "平静",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "167971",
+      "name": "旅行",
+      "artist": "许巍",
+      "artists": [
+        "许巍"
+      ],
+      "album": "每一刻都是崭新的",
+      "albumId": "16967",
+      "cover": "https://p4.music.126.net/GoiTB6oG3vQWntnCjKRw0g==/109951163092691594.jpg",
+      "duration": 266983,
+      "genres": [
+        "摇滚-民谣摇滚",
+        "民谣"
+      ],
+      "tags": [
+        "治愈",
+        "酒吧",
+        "平静",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "27646198",
+      "name": "董小姐",
+      "artist": "宋冬野",
+      "artists": [
+        "宋冬野"
+      ],
+      "album": "安和桥北",
+      "albumId": "2646285",
+      "cover": "https://p4.music.126.net/B8XyAbneWgxRcD95SGMBbA==/109951173825645527.jpg",
+      "duration": 310213,
+      "genres": [
+        "流行"
+      ],
+      "tags": [
+        "抑郁",
+        "酒吧",
+        "平静",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "28977819",
+      "name": "去大理",
+      "artist": "郝云",
+      "artists": [
+        "郝云"
+      ],
+      "album": "去大理",
+      "albumId": "2971114",
+      "cover": "https://p4.music.126.net/TIB1eeavn5tmI4aAwfp6xw==/109951165159904823.jpg",
+      "duration": 233301,
+      "genres": [
+        "民谣"
+      ],
+      "tags": [
+        "抑郁",
+        "酒吧",
+        "旅游",
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "27448352",
+      "name": "Take Me Home Country Roads",
+      "artist": "John Denver",
+      "artists": [
+        "John Denver"
+      ],
+      "album": "The Best of John Denver",
+      "albumId": "2608673",
+      "cover": "https://p3.music.126.net/SiDfTTd0DnoYwghQouQ_GQ==/6621259023118418.jpg",
+      "duration": 192920,
+      "genres": [
+        "乡村"
+      ],
+      "tags": [
+        "浪漫",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "381825",
+      "name": "公路之歌",
+      "artist": "痛仰乐队",
+      "artists": [
+        "痛仰乐队"
+      ],
+      "album": "不要停止我的音乐",
+      "albumId": "37797",
+      "cover": "https://p3.music.126.net/la_yQfJiPmrDvVlaXbdhLA==/109951169200439396.jpg",
+      "duration": 184813,
+      "genres": [
+        "摇滚-流行摇滚"
+      ],
+      "tags": [
+        "酒吧",
+        "旅游",
+        "狂欢",
+        "欢快",
+        "热血励志"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "381821",
+      "name": "再见杰克",
+      "artist": "痛仰乐队",
+      "artists": [
+        "痛仰乐队"
+      ],
+      "album": "不要停止我的音乐",
+      "albumId": "37797",
+      "cover": "https://p3.music.126.net/la_yQfJiPmrDvVlaXbdhLA==/109951169200439396.jpg",
+      "duration": 273787,
+      "genres": [
+        "摇滚-独立摇滚"
+      ],
+      "tags": [
+        "旅游",
+        "狂欢",
+        "有氧",
+        "家务"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "347230",
+      "name": "海阔天空",
+      "artist": "Beyond",
+      "artists": [
+        "Beyond"
+      ],
+      "album": "海阔天空",
+      "albumId": "34209",
+      "cover": "https://p4.music.126.net/iAwVf8ag_45csIUuh1wSZg==/109951168912558470.jpg",
+      "duration": 326000,
+      "genres": [
+        "摇滚-流行摇滚",
+        "流行"
+      ],
+      "tags": [
+        "治愈",
+        "悲伤",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "386175",
+      "name": "倔强",
+      "artist": "五月天",
+      "artists": [
+        "五月天"
+      ],
+      "album": "神的孩子都在跳舞",
+      "albumId": "38259",
+      "cover": "https://p3.music.126.net/6BGLm69kJGI_NPaezIPihA==/109951172136049624.jpg",
+      "duration": 261618,
+      "genres": [
+        "摇滚-流行摇滚",
+        "流行"
+      ],
+      "tags": [
+        "思念",
+        "KTV",
+        "平静",
+        "欢快",
+        "热血励志"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "386844",
+      "name": "杀死那个石家庄人",
+      "artist": "万能青年旅店",
+      "artists": [
+        "万能青年旅店"
+      ],
+      "album": "万能青年旅店 同名专辑",
+      "albumId": "38306",
+      "cover": "https://p4.music.126.net/W1kczDCB4-r-uNAznD1ljg==/108851651165850.jpg",
+      "duration": 344253,
+      "genres": [
+        "摇滚-独立摇滚"
+      ],
+      "tags": [
+        "孤独",
+        "酒吧",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "168091",
+      "name": "蓝莲花",
+      "artist": "许巍",
+      "artists": [
+        "许巍"
+      ],
+      "album": "时光.漫步",
+      "albumId": "16975",
+      "cover": "https://p4.music.126.net/C6txAWMGlVmAcAD37RVutQ==/122045790684028.jpg",
+      "duration": 270524,
+      "genres": [
+        "摇滚-民谣摇滚"
+      ],
+      "tags": [
+        "思念",
+        "活力",
+        "KTV",
+        "酒吧",
+        "旅游",
+        "平静",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "65766",
+      "name": "富士山下",
+      "artist": "陈奕迅",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": "What's Going On…?",
+      "albumId": "6451",
+      "cover": "https://p3.music.126.net/oSMs7RzJFx0TgWCqRC8XjA==/109951171844247587.jpg",
+      "duration": 258902,
+      "genres": [
+        "流行-粤语流行"
+      ],
+      "tags": [
+        "抑郁",
+        "苦情",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "487192079",
+      "name": "红日 (粤语)",
+      "artist": "李克勤",
+      "artists": [
+        "李克勤"
+      ],
+      "album": "李克勤极品之选",
+      "albumId": "35688022",
+      "cover": "https://p4.music.126.net/YSg4LQ3HwB7joPlb_tPtPA==/19196373509550737.jpg",
+      "duration": 284983,
+      "genres": [
+        "流行-粤语流行"
+      ],
+      "tags": [
+        "活力",
+        "KTV",
+        "欢快",
+        "热血励志",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1868553",
+      "name": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "artists": [
+        "Queen"
+      ],
+      "album": "Absolute Greatest",
+      "albumId": "188637",
+      "cover": "https://p3.music.126.net/KibC1IZxV1YlTmITX0SOJA==/109951173872594946.jpg",
+      "duration": 355195,
+      "genres": [
+        "摇滚-前卫摇滚",
+        "摇滚-艺术摇滚",
+        "世界乐器体裁-歌剧"
+      ],
+      "tags": [
+        "思念",
+        "治愈",
+        "KTV",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "3986017",
+      "name": "Viva La Vida",
+      "artist": "Coldplay",
+      "artists": [
+        "Coldplay"
+      ],
+      "album": "Viva La Vida or Death and All His Friends",
+      "albumId": "403157",
+      "cover": "https://p4.music.126.net/Wr13D68yaaknFmxTD5xnoQ==/18569651881855121.jpg",
+      "duration": 242373,
+      "genres": [
+        "摇滚-流行摇滚",
+        "摇滚-室内流行"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "活力",
+        "孤独",
+        "KTV",
+        "酒吧",
+        "狂欢",
+        "平静",
+        "放松",
+        "欢快",
+        "驾车"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "17177324",
+      "name": "Yellow",
+      "artist": "Coldplay",
+      "artists": [
+        "Coldplay"
+      ],
+      "album": "Yellow",
+      "albumId": "1582613",
+      "cover": "https://p3.music.126.net/n6BatGZdnRaEnIC0h7kVOg==/109951167815599264.jpg",
+      "duration": 266843,
+      "genres": [
+        "摇滚-流行摇滚"
+      ],
+      "tags": [
+        "治愈",
+        "KTV",
+        "酒吧",
+        "平静",
+        "放松",
+        "欢快",
+        "热血励志"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "26289183",
+      "name": "Hotel California (2013 Remaster)",
+      "artist": "Eagles",
+      "artists": [
+        "Eagles"
+      ],
+      "album": "The Studio Albums 1972-1979 (2013 Remaster)",
+      "albumId": "2446101",
+      "cover": "https://p4.music.126.net/m_HGFCoSwhJYcJjgVaiq7A==/109951165261316702.jpg",
+      "duration": 391376,
+      "genres": [
+        "摇滚-南方摇滚"
+      ],
+      "tags": [
+        "KTV",
+        "酒吧",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "429465986",
+      "name": "Blitzkrieg Bop",
+      "artist": "Ramones",
+      "artists": [
+        "Ramones"
+      ],
+      "album": "Ramones (40th Anniversary Deluxe Edition) [2016 Remaster]",
+      "albumId": "34868236",
+      "cover": "https://p4.music.126.net/WKNbudvpeXews2HHwxTF3w==/109951165852008820.jpg",
+      "duration": 134466,
+      "genres": [
+        "摇滚"
+      ],
+      "tags": [],
+      "wikiOk": true
+    },
+    {
+      "id": "1368754688",
+      "name": "爱人错过",
+      "artist": "告五人",
+      "artists": [
+        "告五人"
+      ],
+      "album": "我肯定在几百年前就说过爱你",
+      "albumId": "79515295",
+      "cover": "https://p3.music.126.net/awJUvRnQYOjyoUJbzfL-Ig==/109951172190059964.jpg",
+      "duration": 292074,
+      "genres": [
+        "摇滚-流行摇滚"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "活力",
+        "治愈",
+        "孤独",
+        "KTV",
+        "酒吧",
+        "狂欢",
+        "放松",
+        "悲伤",
+        "有氧",
+        "家务"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1313303916",
+      "name": "In the End",
+      "artist": "Linkin Park",
+      "artists": [
+        "Linkin Park"
+      ],
+      "album": "Hybrid Theory",
+      "albumId": "73668796",
+      "cover": "https://p3.music.126.net/CUgGGyE5KHiRsyR43mF3eQ==/109951163572864669.jpg",
+      "duration": 216880,
+      "genres": [
+        "金属-新金属"
+      ],
+      "tags": [
+        "活力",
+        "狂欢",
+        "放松",
+        "举铁"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "16686599",
+      "name": "Numb",
+      "artist": "Linkin Park",
+      "artists": [
+        "Linkin Park"
+      ],
+      "album": "Meteora",
+      "albumId": "1537646",
+      "cover": "https://p3.music.126.net/dQJQCYgIJUzqcD_b_2PpIA==/109951166701647085.jpg",
+      "duration": 187520,
+      "genres": [
+        "金属"
+      ],
+      "tags": [
+        "足球",
+        "极限运动",
+        "热血励志"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1696823",
+      "name": "Nothing Else Matters",
+      "artist": "Metallica",
+      "artists": [
+        "Metallica"
+      ],
+      "album": "Greatest Hits Part I",
+      "albumId": "172148",
+      "cover": "https://p4.music.126.net/MszkK3Ir7kq_GPtxF25b1A==/109951164373662148.jpg",
+      "duration": 388733,
+      "genres": [
+        "金属-重金属"
+      ],
+      "tags": [
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "5052317",
+      "name": "Lose Yourself",
+      "artist": "Eminem",
+      "artists": [
+        "Eminem"
+      ],
+      "album": "8 Mile",
+      "albumId": "501243",
+      "cover": "https://p4.music.126.net/e97RIgPdyoJdQQS6Waw0VQ==/109951173366641451.jpg",
+      "duration": 321960,
+      "genres": [
+        "原声带-电影原声",
+        "嘻哈说唱-硬核说唱"
+      ],
+      "tags": [
+        "苦情",
+        "活力",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1357785909",
+      "name": "野狼disco",
+      "artist": "宝石Gem",
+      "artists": [
+        "宝石Gem"
+      ],
+      "album": "野狼disco",
+      "albumId": "83008035",
+      "cover": "https://p3.music.126.net/USRrIEfSNxJ4JnfKp4f6pA==/109951164470147956.jpg",
+      "duration": 239198,
+      "genres": [
+        "嘻哈说唱-中文说唱"
+      ],
+      "tags": [
+        "活力",
+        "夜店"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1931568153",
+      "name": "See You Again (feat. Charlie Puth)",
+      "artist": "Wiz Khalifa / Charlie Puth",
+      "artists": [
+        "Wiz Khalifa",
+        "Charlie Puth"
+      ],
+      "album": "See You Again (feat. Charlie Puth)",
+      "albumId": "142410997",
+      "cover": "https://p4.music.126.net/ySlZF-JaGZydAvbkUVkd8w==/109951167192586722.jpg",
+      "duration": 229525,
+      "genres": [
+        "流行-欧美流行",
+        "嘻哈说唱-流行说唱"
+      ],
+      "tags": [
+        "旅游",
+        "平静",
+        "放松",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2004562490",
+      "name": "Kill Bill",
+      "artist": "SZA",
+      "artists": [
+        "SZA"
+      ],
+      "album": "SOS",
+      "albumId": "156059897",
+      "cover": "https://p4.music.126.net/qQ5e7rM-xY6YWJW9_3tR-w==/109951168121859537.jpg",
+      "duration": 153994,
+      "genres": [
+        "R&B-另类R&B",
+        "流行",
+        "嘻哈说唱"
+      ],
+      "tags": [
+        "活力",
+        "旅游",
+        "狂欢",
+        "放松",
+        "欢快",
+        "散步",
+        "悲伤",
+        "有氧",
+        "家务"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "28403111",
+      "name": "特别的人",
+      "artist": "方大同",
+      "artists": [
+        "方大同"
+      ],
+      "album": "危险世界",
+      "albumId": "2759704",
+      "cover": "https://p4.music.126.net/3Y0A55OzEnqKNiH5ODA54A==/109951172683046522.jpg",
+      "duration": 259064,
+      "genres": [
+        "R&B-当代R&B",
+        "流行-华语流行"
+      ],
+      "tags": [
+        "KTV",
+        "婚礼",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "16435051",
+      "name": "Rolling in the Deep",
+      "artist": "Adele",
+      "artists": [
+        "Adele"
+      ],
+      "album": "Rolling in the Deep",
+      "albumId": "1515350",
+      "cover": "https://p3.music.126.net/GgFkzR6_T5jW2msFLU7rKg==/109951168981890417.jpg",
+      "duration": 228093,
+      "genres": [
+        "R&B-灵魂乐",
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "活力",
+        "KTV",
+        "极限运动",
+        "举铁"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "441612583",
+      "name": "City Of Stars (From \"La La Land\" Soundtrack)",
+      "artist": "Ryan Gosling / Emma Stone",
+      "artists": [
+        "Ryan Gosling",
+        "Emma Stone"
+      ],
+      "album": "La La Land (Original Motion Picture Soundtrack)",
+      "albumId": "35046112",
+      "cover": "https://p4.music.126.net/ecDpT-UCnfX4CF9DbVullQ==/109951174481339048.jpg",
+      "duration": 149706,
+      "genres": [
+        "原声带-电影原声",
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "平静"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "29771146",
+      "name": "The Nights",
+      "artist": "Avicii / Nicholas Furlong",
+      "artists": [
+        "Avicii",
+        "Nicholas Furlong"
+      ],
+      "album": "The Days / Nights (Remixes /EP)",
+      "albumId": "3076168",
+      "cover": "https://p3.music.126.net/koIamsToq3nev4aQEHYlPg==/109951170289976953.jpg",
+      "duration": 176658,
+      "genres": [
+        "电子-前卫浩室"
+      ],
+      "tags": [
+        "活力",
+        "夜店",
+        "狂欢",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "36990266",
+      "name": "Faded",
+      "artist": "Alan Walker",
+      "artists": [
+        "Alan Walker"
+      ],
+      "album": "Faded",
+      "albumId": "3406843",
+      "cover": "https://p3.music.126.net/OEZ0FzlPU-GPUjqHgCRqjA==/109951165976856263.jpg",
+      "duration": 212626,
+      "genres": [
+        "电子-中速节奏"
+      ],
+      "tags": [
+        "活力",
+        "夜店",
+        "酒吧",
+        "狂欢",
+        "放松",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "29572501",
+      "name": "Blank Space",
+      "artist": "Taylor Swift",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "album": "1989 (Deluxe)",
+      "albumId": "3029801",
+      "cover": "https://p4.music.126.net/3KDqQ9XW2Khj5Ia4tRqAAw==/18771962022688349.jpg",
+      "duration": 231826,
+      "genres": [
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "活力",
+        "狂欢",
+        "欢快",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "451703096",
+      "name": "Shape of You",
+      "artist": "Ed Sheeran",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "album": "Shape of You",
+      "albumId": "35114127",
+      "cover": "https://p4.music.126.net/ZAbThPRnV0wVu2er0PIlvA==/109951168805157389.jpg",
+      "duration": 233712,
+      "genres": [
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "活力"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "25657276",
+      "name": "Just the Way You Are",
+      "artist": "Bruno Mars",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "album": "Doo-Wops & Hooligans",
+      "albumId": "2270045",
+      "cover": "https://p3.music.126.net/8974g9y7cSc7JBgFQ1WP2Q==/109951166605470984.jpg",
+      "duration": 220798,
+      "genres": [
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "活力",
+        "KTV",
+        "婚礼",
+        "旅游",
+        "狂欢",
+        "放松",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1406633327",
+      "name": "Blinding Lights",
+      "artist": "The Weeknd",
+      "artists": [
+        "The Weeknd"
+      ],
+      "album": "Blinding Lights",
+      "albumId": "83768303",
+      "cover": "https://p3.music.126.net/N-bKreSjAKtuY7bHm5hwzw==/109951165370121751.jpg",
+      "duration": 200045,
+      "genres": [
+        "流行-欧美流行",
+        "流行-合成器流行"
+      ],
+      "tags": [
+        "思念",
+        "活力",
+        "夜店",
+        "酒吧",
+        "狂欢",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2411634",
+      "name": "A Thousand Years",
+      "artist": "Christina Perri",
+      "artists": [
+        "Christina Perri"
+      ],
+      "album": "A Thousand Years",
+      "albumId": "243354",
+      "cover": "https://p3.music.126.net/3b9Qtu_aVyGvJiz60M0ACw==/109951167587259721.jpg",
+      "duration": 285120,
+      "genres": [
+        "原声带-电影原声",
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "治愈",
+        "婚礼",
+        "旅游",
+        "平静",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "460043703",
+      "name": "Perfect",
+      "artist": "Ed Sheeran",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "album": "÷ (Deluxe)",
+      "albumId": "35150843",
+      "cover": "https://p4.music.126.net/99_i681E6ZE74t_xue6PUA==/109951166151204092.jpg",
+      "duration": 263400,
+      "genres": [
+        "流行-欧美流行",
+        "流行-成人当代音乐"
+      ],
+      "tags": [
+        "浪漫",
+        "咖啡厅",
+        "婚礼",
+        "酒吧",
+        "平静",
+        "放松",
+        "复古感"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1355147933",
+      "name": "bad guy",
+      "artist": "Billie Eilish",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "album": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+      "albumId": "78243642",
+      "cover": "https://p3.music.126.net/pwdKXrULoMseOQTW8Tp8yw==/109951174143622531.jpg",
+      "duration": 194087,
+      "genres": [
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "活力",
+        "KTV",
+        "夜店",
+        "婚礼",
+        "旅游",
+        "狂欢",
+        "放松",
+        "欢快",
+        "驾车",
+        "家务",
+        "自信"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1433934518",
+      "name": "Levitating",
+      "artist": "Dua Lipa",
+      "artists": [
+        "Dua Lipa"
+      ],
+      "album": "Future Nostalgia",
+      "albumId": "86827685",
+      "cover": "https://p3.music.126.net/AJP6zkoNdMNqJxEpP5r_vQ==/109951169044863787.jpg",
+      "duration": 203810,
+      "genres": [
+        "流行-欧美流行",
+        "流行-流行舞曲"
+      ],
+      "tags": [
+        "甜蜜",
+        "浪漫",
+        "活力",
+        "婚礼",
+        "旅游",
+        "狂欢",
+        "平静",
+        "放松",
+        "欢快",
+        "驾车",
+        "家务"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2617944302",
+      "name": "Die With A Smile",
+      "artist": "Lady Gaga / Bruno Mars",
+      "artists": [
+        "Lady Gaga",
+        "Bruno Mars"
+      ],
+      "album": "Die With A Smile",
+      "albumId": "245237092",
+      "cover": "https://p3.music.126.net/ycobchpRFRpUx_oKSoTkPw==/109951170009341937.jpg",
+      "duration": 251667,
+      "genres": [
+        "流行-欧美流行"
+      ],
+      "tags": [
+        "浪漫",
+        "思念",
+        "活力",
+        "旅游",
+        "放松",
+        "KTV"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "536622304",
+      "name": "Lemon",
+      "artist": "米津玄師",
+      "artists": [
+        "米津玄師"
+      ],
+      "album": "Lemon",
+      "albumId": "37575103",
+      "cover": "https://p4.music.126.net/jtPZRUFrSS-nRCjW_LYowQ==/109951166521931227.jpg",
+      "duration": 256000,
+      "genres": [
+        "原声带-电视剧原声",
+        "流行-日本流行"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "平静",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "1409311773",
+      "name": "夜に駆ける",
+      "artist": "YOASOBI",
+      "artists": [
+        "YOASOBI"
+      ],
+      "album": "夜に駆ける",
+      "albumId": "84072830",
+      "cover": "https://p3.music.126.net/3xWlqwYmfwRFebeiONUpGg==/109951164546210608.jpg",
+      "duration": 261013,
+      "genres": [
+        "流行-日本流行"
+      ],
+      "tags": [
+        "思念",
+        "活力",
+        "狂欢",
+        "放松",
+        "欢快",
+        "有氧",
+        "家务"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "22786083",
+      "name": "First Love",
+      "artist": "宇多田ヒカル",
+      "artists": [
+        "宇多田ヒカル"
+      ],
+      "album": "First Love",
+      "albumId": "2093862",
+      "cover": "https://p3.music.126.net/qoZkuf7BYl4hRi2vSSEXWQ==/109951165561290057.jpg",
+      "duration": 257893,
+      "genres": [
+        "原声带-电视剧原声",
+        "流行-日本流行"
+      ],
+      "tags": [
+        "治愈",
+        "婚礼",
+        "平静",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "443242",
+      "name": "Summer",
+      "artist": "久石譲",
+      "artists": [
+        "久石譲"
+      ],
+      "album": "ENCORE",
+      "albumId": "43013",
+      "cover": "https://p4.music.126.net/mRQX2v6Ha_uhzMsri8GS6Q==/109951166519120083.jpg",
+      "duration": 153971,
+      "genres": [
+        "原声带-电影原声",
+        "轻音乐-流行轻音乐"
+      ],
+      "tags": [
+        "治愈"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "28191836",
+      "name": "Merry Christmas Mr. Lawrence",
+      "artist": "坂本龍一 / Jaques Morelenbaum / Judy Kang",
+      "artists": [
+        "坂本龍一",
+        "Jaques Morelenbaum",
+        "Judy Kang"
+      ],
+      "album": "THREE",
+      "albumId": "2744075",
+      "cover": "https://p3.music.126.net/IiYz3klkS75rNffGDkHHCw==/109951172057518307.jpg",
+      "duration": 335106,
+      "genres": [
+        "轻音乐"
+      ],
+      "tags": [
+        "治愈",
+        "孤独",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "22829932",
+      "name": "River Flows in You",
+      "artist": "Yiruma",
+      "artists": [
+        "Yiruma"
+      ],
+      "album": "The Best - Reminiscent 10th Anniversary",
+      "albumId": "2076830",
+      "cover": "https://p3.music.126.net/hG_GIDqq9UP_uMStU11Tuw==/109951165967036244.jpg",
+      "duration": 214693,
+      "genres": [
+        "轻音乐",
+        "新世纪"
+      ],
+      "tags": [
+        "思念",
+        "浪漫",
+        "治愈",
+        "孤独",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2028319492",
+      "name": "Dynamite (Live)",
+      "artist": "BTS (防弹少年团)",
+      "artists": [
+        "BTS (防弹少年团)"
+      ],
+      "album": "2020 Mnet Asian Music Awards",
+      "albumId": "161404993",
+      "cover": "https://p4.music.126.net/JK9L7JWOYocp7gaqlwDgSA==/109951168451799432.jpg",
+      "duration": 232124,
+      "genres": [
+        "流行-KPop"
+      ],
+      "tags": [],
+      "wikiOk": true
+    },
+    {
+      "id": "1357116203",
+      "name": "Kill This Love",
+      "artist": "BLACKPINK",
+      "artists": [
+        "BLACKPINK"
+      ],
+      "album": "KILL THIS LOVE",
+      "albumId": "78356262",
+      "cover": "https://p4.music.126.net/ojFHFuS4Qf7R9aFuNnHwuA==/109951167720832660.jpg",
+      "duration": 189052,
+      "genres": [
+        "流行-KPop"
+      ],
+      "tags": [
+        "活力",
+        "欢快",
+        "有氧"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2155478102",
+      "name": "Supernova",
+      "artist": "aespa",
+      "artists": [
+        "aespa"
+      ],
+      "album": "Supernova",
+      "albumId": "195705500",
+      "cover": "https://p3.music.126.net/7b_fdQXbjXfz_mOAASfaZw==/109951169676345946.jpg",
+      "duration": 178880,
+      "genres": [
+        "流行-KPop",
+        "流行-流行舞曲"
+      ],
+      "tags": [
+        "活力",
+        "旅游",
+        "放松",
+        "欢快"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2758025627",
+      "name": "Ditto",
+      "artist": "NewJeans / DanielleMarsh",
+      "artists": [
+        "NewJeans",
+        "DanielleMarsh"
+      ],
+      "album": "NewJeans",
+      "albumId": "357480227",
+      "cover": "https://p4.music.126.net/RUexaTTN3LdbOApaWRzWBA==/109951174300820719.jpg",
+      "duration": 185572,
+      "genres": [
+        "流行"
+      ],
+      "tags": [
+        "思念",
+        "活力",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "26178632",
+      "name": "Good Day (Japanese Version)",
+      "artist": "IU",
+      "artists": [
+        "IU"
+      ],
+      "album": "Good Day (Japanese Version)",
+      "albumId": "2413058",
+      "cover": "https://p4.music.126.net/kU1li2AQ2PgbI0j7ghm44Q==/109951163410986695.jpg",
+      "duration": 235946,
+      "genres": [
+        "流行"
+      ],
+      "tags": [
+        "活力"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2637558926",
+      "name": "APT.",
+      "artist": "ROSÉ / Bruno Mars",
+      "artists": [
+        "ROSÉ",
+        "Bruno Mars"
+      ],
+      "album": "APT.",
+      "albumId": "251077657",
+      "cover": "https://p3.music.126.net/t47xJ6AwOv9qOQ51PZoiPw==/109951170052324935.jpg",
+      "duration": 169917,
+      "genres": [
+        "流行-流行舞曲"
+      ],
+      "tags": [
+        "狂欢",
+        "欢快",
+        "放松",
+        "婚礼",
+        "自信",
+        "旅游",
+        "KTV",
+        "活力",
+        "热血励志",
+        "甜蜜"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "411907897",
+      "name": "極楽浄土",
+      "artist": "GARNiDELiA",
+      "artists": [
+        "GARNiDELiA"
+      ],
+      "album": "約束 -Promise code-",
+      "albumId": "34686637",
+      "cover": "https://p3.music.126.net/T01LxKNXKebyWE0GBPzyeA==/109951167953959333.jpg",
+      "duration": 218800,
+      "genres": [
+        "二次元",
+        "流行-日本流行"
+      ],
+      "tags": [
+        "狂欢",
+        "欢快",
+        "热血励志"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "461011",
+      "name": "恋愛サーキュレーション",
+      "artist": "花澤香菜",
+      "artists": [
+        "花澤香菜"
+      ],
+      "album": "化物語音楽全集 Songs&Soundtracks",
+      "albumId": "44589",
+      "cover": "https://p4.music.126.net/trNd_qQQo27HEUN4ELnOSg==/109951166198077552.jpg",
+      "duration": 255094,
+      "genres": [
+        "二次元-动漫原声"
+      ],
+      "tags": [
+        "思念",
+        "欢快",
+        "舞蹈"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "22091746",
+      "name": "Take Five",
+      "artist": "Dave Brubeck",
+      "artists": [
+        "Dave Brubeck"
+      ],
+      "album": "Time Out",
+      "albumId": "2031956",
+      "cover": "https://p3.music.126.net/rKi_1aml_NU9CkmdnAankg==/2544269908004791.jpg",
+      "duration": 326800,
+      "genres": [
+        "爵士-冷爵士"
+      ],
+      "tags": [
+        "浪漫",
+        "咖啡厅"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "21154041",
+      "name": "What A Wonderful World",
+      "artist": "Louis Armstrong",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "What A Wonderful World",
+      "albumId": "1956167",
+      "cover": "https://p4.music.126.net/ktdNfvQS_oWPSfmm-cWj0w==/109951166610864659.jpg",
+      "duration": 139226,
+      "genres": [
+        "爵士-人声爵士"
+      ],
+      "tags": [
+        "浪漫",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "22489132",
+      "name": "Don't Know Why",
+      "artist": "Norah Jones",
+      "artists": [
+        "Norah Jones"
+      ],
+      "album": "Don't Know Why",
+      "albumId": "2059877",
+      "cover": "https://p4.music.126.net/BvAmpUv0iGlo_p5PMSLsHQ==/109951170048455947.jpg",
+      "duration": 187600,
+      "genres": [
+        "爵士-当代爵士"
+      ],
+      "tags": [
+        "浪漫",
+        "酒吧",
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "406346451",
+      "name": "Symphony No. 40:1st movement",
+      "artist": "Wolfgang Amadeus Mozart",
+      "artists": [
+        "Wolfgang Amadeus Mozart"
+      ],
+      "album": "The Top 100 Masterpieces of Classical Music",
+      "albumId": "34559089",
+      "cover": "https://p3.music.126.net/4WCv7Vukdct5KS_MQpUrpA==/1424967072318072.jpg",
+      "duration": 459040,
+      "genres": [
+        "古典-古典主义时期"
+      ],
+      "tags": [],
+      "wikiOk": true
+    },
+    {
+      "id": "1482916319",
+      "name": "巴赫G弦上的咏叹调",
+      "artist": "巴赫G弦上的咏叹调",
+      "artists": [
+        "巴赫G弦上的咏叹调"
+      ],
+      "album": "Bach Air on the G String",
+      "albumId": "96064283",
+      "cover": "https://p3.music.126.net/9-SSQp7Hi17lfWeKroEiBQ==/109951165349957221.jpg",
+      "duration": 288000,
+      "genres": [
+        "古典-巴洛克时期"
+      ],
+      "tags": [],
+      "wikiOk": true
+    },
+    {
+      "id": "478507889",
+      "name": "卡农（经典钢琴版）",
+      "artist": "dylanf",
+      "artists": [
+        "dylanf"
+      ],
+      "album": "卡农Canon in D",
+      "albumId": "35308023",
+      "cover": "https://p4.music.126.net/fL7FAeRby1s7JreBqoOKjg==/109951165175371079.jpg",
+      "duration": 300751,
+      "genres": [
+        "古典-巴洛克时期"
+      ],
+      "tags": [
+        "放松"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "139774",
+      "name": "The truth that you leave",
+      "artist": "Pianoboy高至豪",
+      "artists": [
+        "Pianoboy高至豪"
+      ],
+      "album": "The truth that you leave",
+      "albumId": "13934",
+      "cover": "https://p4.music.126.net/9idkdzbel_-lYBP7Dv_dVQ==/102254581395289.jpg",
+      "duration": 223467,
+      "genres": [
+        "纯演奏音乐"
+      ],
+      "tags": [
+        "抑郁",
+        "思念",
+        "苦情",
+        "治愈",
+        "孤独",
+        "夜店",
+        "放松",
+        "悲伤"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "2055757947",
+      "name": "Lofi Hip Hop",
+      "artist": "Lo Fi Hip Hop / Lofi Hip-Hop Beats / Lo-Fi Beats",
+      "artists": [
+        "Lo Fi Hip Hop",
+        "Lofi Hip-Hop Beats",
+        "Lo-Fi Beats"
+      ],
+      "album": "Lofi Chill Vibes",
+      "albumId": "167647639",
+      "cover": "https://p3.music.126.net/h4bxdUio5zvePXCvSJgQjQ==/109951168678802939.jpg",
+      "duration": 192006,
+      "genres": [
+        "原声带-电影原声"
+      ],
+      "tags": [],
+      "wikiOk": true
+    },
+    {
+      "id": "1620506",
+      "name": "He's a Pirate",
+      "artist": "Klaus Badelt",
+      "artists": [
+        "Klaus Badelt"
+      ],
+      "album": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "albumId": "164579",
+      "cover": "https://p4.music.126.net/s0AcS2ARPTfC_zjrTaaXXQ==/109951171836744881.jpg",
+      "duration": 90426,
+      "genres": [
+        "原声带-电影原声",
+        "原声带-Disney",
+        "原声带-史诗音乐"
+      ],
+      "tags": [
+        "活力",
+        "狂欢"
+      ],
+      "wikiOk": true
+    },
+    {
+      "id": "29734857",
+      "name": "Cornfield Chase",
+      "artist": "Hans Zimmer",
+      "artists": [
+        "Hans Zimmer"
+      ],
+      "album": "Interstellar (Original Motion Picture Soundtrack) [Expanded Edition]",
+      "albumId": "3056517",
+      "cover": "https://p3.music.126.net/U3oZfHlbzrFxuR9Y9jOgkA==/109951168223454519.jpg",
+      "duration": 126959,
+      "genres": [
+        "原声带-电影原声",
+        "古典-当代古典音乐"
+      ],
+      "tags": [
+        "孤独",
+        "冥想",
+        "放松"
+      ],
+      "wikiOk": true
+    }
+  ]
+}

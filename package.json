@@ -1,0 +1,23 @@
+{
+  "name": "redheart-archive",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "红心归档 — 把网易云音乐「我喜欢的音乐」自动整理成主题歌单",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js --open",
+    "test": "node --test",
+    "demo:build": "node scripts/build-demo.mjs",
+    "smoke:live": "node scripts/smoke-live.mjs",
+    "build:app": "bash scripts/build-app.sh",
+    "build:share": "bash scripts/build-share.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "NeteaseCloudMusicApi": "4.34.1",
+    "express": "^4.21.2"
+  }
+}
